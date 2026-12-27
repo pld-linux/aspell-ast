@@ -2,16 +2,17 @@ Summary:	Asturian dictionary for aspell
 Summary(pl.UTF-8):	Słownik asturski dla aspella
 Name:		aspell-ast
 Version:	0.01
-Release:	2
+Release:	3
 Epoch:		1
 License:	GPL v2
 Group:		Applications/Text
-Source0:	http://ftp.gnu.org/gnu/aspell/dict/ast/aspell6-ast-%{version}.tar.bz2
+Source0:	https://ftp.gnu.org/gnu/aspell/dict/ast/aspell6-ast-%{version}.tar.bz2
 # Source0-md5:	28955414fef2bc3e5395d45e051bdcd9
 URL:		http://aspell.net/
-BuildRequires:	aspell >= 3:0.60.0
+# first release with dictionary hashes independent of size_t
+BuildRequires:	aspell >= 3:0.60.8.3-2
 BuildRequires:	which
-Requires:	aspell >= 3:0.60.0
+Requires:	aspell >= 3:0.60.8.3-2
 BuildArch:	noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
